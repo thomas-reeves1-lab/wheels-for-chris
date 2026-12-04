@@ -1,0 +1,4 @@
+# Secrets: never commit env files (weekly hygiene 2026-12-04)
+.env
+.env.*
+!.env.example
